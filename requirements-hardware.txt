@@ -1,0 +1,2 @@
+# Necessário somente para ESP32 físico ou emulação por pseudoterminal.
+pyserial==3.5

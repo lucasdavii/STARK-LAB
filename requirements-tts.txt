@@ -1,0 +1,6 @@
+# Dependências do subsistema de voz; instalar com:
+# uv pip install --python .venv/bin/python -r requirements-tts.txt
+piper-tts==1.8.0
+soundfile==0.14.0
+scipy==1.17.1
+numpy==2.4.6

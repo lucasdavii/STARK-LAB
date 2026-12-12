@@ -1,0 +1,17 @@
+{
+    "chaves josias": "Jarvis Desligue as luzes",
+    "jarvis desenhos leds": "Jarvis desligue os LEDs",
+    "chaves a quente demais aqui dentro": "Jarvis, ta quente demais aqui dentro",
+    "jarvis ver como é que tá a unidade desse lugar": "Jarvis, vê como é que tá a umidade desse lugar.",
+    "já vê se tu consegue identificar o que está acontecendo": "Jarvis, tu consegue me explicar o que tá acontecendo?",
+    "jarvis preciso que você desligue a iluminação e verificar a temperatura do laboratório": "Jarvis, preciso que você desligue a iluminação e verifique a temperatura do laboratório.",
+    "jarvis caso algum ser só presente uma falha como você conseguir identificar o problema": "Jarvis, caso algum sensor apresente uma falha, como você conseguiria identificar o problema?",
+    "jarvis verificar comunicação serial com sp 32": "Jarvis, verifique a comunicação serial com o ESP32.",
+    "jarvis analise os dados provedores do dkx 22": "Jarvis, analise os dados provenientes do DHT22.",
+    "jarvis não altera a iluminação apenas consiste a temperatura": "Jarvis, não altere a iluminação, apenas consulte a temperatura.",
+    "chaves o ator está ativo ou desativado": "Jarvis, o reator está ativo ou desativado",
+    "jogos explique porque a umidade na mesma coisa que temperatura": "Jarvis, explique por que a umidade não é a mesma coisa que a temperatura.",
+    "ah eu tô falando para caralho agora": "ah eu to falando rapido pra caralho agora",
+    "novinha dançando": "é foda ne baitola",
+    "auto coleção normalmente sem mencionar o chaves agora": "ah eu to conversando normalmente sem mencionar o jarvis agora"
+}

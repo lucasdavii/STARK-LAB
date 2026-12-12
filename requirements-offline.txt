@@ -1,0 +1,3 @@
+# Modelos são reutilizados exclusivamente do cache/disco; não há download na execução.
+# uv pip install --python .venv/bin/python -r requirements-offline.txt
+faster-whisper==1.2.1
